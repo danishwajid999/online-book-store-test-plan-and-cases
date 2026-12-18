@@ -1,9 +1,9 @@
 # Online Book Store – Test Plan and Test Cases
 
-**Assignment No. 2 – Test Plan and Test Cases**
-**Prepared by:** Danish Wajid
-**Program:** QA Internship (Manual + Automation)
-**Tool:** Testworthy
+- **Assignment:** No. 2 – Test Plan and Test Cases
+- **Prepared by:** Danish Wajid
+- **Program:** QA Internship (Manual + Automation)
+- **Tool:** Testworthy
 
 This repository contains the test plan, test cases, and test execution results for the **Online Book Store** system. The work is based on the refined requirements from Assignment 1 (Requirement Analysis): functional requirements FR-01 to FR-10, non-functional requirements NFR-01 to NFR-05, user stories, and Gherkin acceptance scenarios.
 
