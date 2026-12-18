@@ -1,0 +1,58 @@
+﻿Test Case ID,Testworthy ID,Suite,Requirement ID,Title,Test Steps,Expected Results,Priority,Type,Status
+TC-REG-01,TC-1,User Registration,FR-01,Register with valid details,"1. Open Register page 2. Enter valid name, unique email, and strong password 3. Click Register",Account is created and a registration success message is shown,High,Smoke,Passed
+TC-REG-02,TC-2,User Registration,FR-01,Register with an already registered email,1. Open Register page 2. Enter an existing email with valid other fields 3. Click Register,Error 'Email already exists' is shown; no new account is created,High,Negative,Passed
+TC-REG-03,TC-3,User Registration,FR-01,Register with empty mandatory fields,1. Open Register page 2. Leave all fields blank 3. Click Register,Validation messages shown for each required field,Medium,Negative,Passed
+TC-REG-04,TC-4,User Registration,FR-01,Register with invalid email format,1. Enter 'user@@mail' as email 2. Fill other fields correctly 3. Click Register,Error 'Enter a valid email address',Medium,Negative,Passed
+TC-REG-05,TC-5,User Registration,FR-01,Register with weak password,1. Enter password '123' 2. Fill other fields 3. Click Register,Error shown with password rules; registration blocked,Medium,Negative,Failed
+TC-REG-06,TC-6,User Registration,FR-01,Password and confirm password mismatch,1. Enter different values in both password fields 2. Click Register,Error 'Passwords do not match',Medium,Negative,Passed
+TC-LOG-01,TC-7,Login and Authentication,FR-02,Login with valid credentials,1. Open Login page 2. Enter valid email and password 3. Click Login,User is logged in and lands on home page showing their name,High,Smoke,Passed
+TC-LOG-02,TC-8,Login and Authentication,FR-02,Login with wrong password,"1. Enter valid email, wrong password 2. Click Login",Error message shown; user is not logged in,High,Negative,Passed
+TC-LOG-03,TC-9,Login and Authentication,FR-02,Login with unregistered email,1. Enter an email that is not registered 2. Click Login,Error 'Invalid email or password',Medium,Negative,Passed
+TC-LOG-04,TC-10,Login and Authentication,FR-02,Login with empty fields,1. Leave email and password blank 2. Click Login,Validation messages for required fields,Medium,Negative,Passed
+TC-LOG-05,TC-11,Login and Authentication,FR-02,Logout,1. Log in 2. Click Logout,Session ends securely and user returns to login or home page as visitor,High,Regression,Passed
+TC-LOG-06,TC-12,Login and Authentication,NFR-02,Password field is masked,1. Open Login page 2. Type in the password field,Characters are shown as dots or asterisks,Low,Regression,Passed
+TC-LOG-07,TC-13,Login and Authentication,FR-02,Login repeatedly as a regular flow,1. Run the valid-login flow with 3 different valid accounts,Each login succeeds consistently,Medium,Automation Candidate,Passed
+TC-CAT-01,TC-14,Catalog and Search,FR-03,Browse the book catalog,1. Open the Books/Catalog page,"Books display with title, cover image, and price",High,Smoke,Passed
+TC-CAT-02,TC-15,Catalog and Search,FR-03,"Filter or sort books (category/price), if available",1. Open catalog 2. Select a category or sort by price,List updates and shows only matching or correctly sorted books,Medium,Regression,Passed
+TC-CAT-03,TC-16,Catalog and Search,FR-03,Pagination works,1. Open catalog with more books than one page 2. Click page 2,Next set of books loads correctly,Low,Regression,Passed
+TC-SRC-01,TC-17,Catalog and Search,FR-04,Search by valid title,1. Enter an existing book title in search 2. Click Search,Relevant matching book(s) are shown,High,Smoke,Passed
+TC-SRC-02,TC-18,Catalog and Search,FR-04,Search by author name,1. Enter an author name 2. Click Search,Books by that author are listed,Medium,Regression,Passed
+TC-SRC-03,TC-19,Catalog and Search,FR-04,Search with no matching result,1. Enter 'zzzxxyy123' 2. Click Search,Message 'No books found'; no errors,Medium,Negative,Passed
+TC-SRC-04,TC-20,Catalog and Search,FR-04,Search with empty input,1. Leave search box empty 2. Click Search,"Full catalog is shown, or a prompt to enter a keyword",Low,Negative,Failed
+TC-SRC-05,TC-21,Catalog and Search,FR-04,Search by title (repeatable),1. Search for 5 known titles one by one,Each returns the correct book,Medium,Automation Candidate,Passed
+TC-SRC-06,TC-22,Catalog and Search,FR-04,Search by category,1. Enter or select an existing category (e.g. Fiction) 2. Click Search,Books belonging to that category are listed,Medium,Regression,Passed
+TC-DET-01,TC-23,Book Details,FR-05,View book details,1. Open catalog or search results 2. Click a book,"Details page shows title, author, category, price, description, and stock availability",High,Smoke,Passed
+TC-DET-02,TC-24,Book Details,FR-05,Out-of-stock book display,1. Open an out-of-stock book,'Out of stock' is shown and Add to Cart is disabled,Medium,Negative,Passed
+TC-CART-01,TC-25,Shopping Cart,FR-06,Add a book to cart,1. Open a book 2. Click Add to Cart,Book appears in cart; cart count and total are updated,High,Smoke,Passed
+TC-CART-02,TC-26,Shopping Cart,FR-06,Add multiple different books,1. Add 3 different books,All 3 appear in cart with correct prices,Medium,Regression,Passed
+TC-CART-03,TC-27,Shopping Cart,FR-07,Update quantity,1. Open cart 2. Change quantity to 3,Line total and cart total update automatically,High,Regression,Passed
+TC-CART-04,TC-28,Shopping Cart,FR-07,Remove a book from cart,1. Open cart 2. Click Remove on a book,Book is removed and cart total is updated,High,Regression,Passed
+TC-CART-05,TC-29,Shopping Cart,FR-07,Set quantity to 0 or negative,1. Enter 0 or -1 as quantity 2. Update cart,"Error shown, or the item is removed; no negative totals",Medium,Negative,Failed
+TC-CART-06,TC-30,Shopping Cart,FR-06,Cart persists after page refresh,1. Add a book 2. Refresh the page,Cart items are still present,Medium,Regression,Passed
+TC-CART-07,TC-31,Shopping Cart,FR-06,Add to cart (repeatable flow),1. Add a book and verify the cart count and total,Cart updates correctly each time,High,Automation Candidate,Passed
+TC-CHK-01,TC-32,Checkout,FR-08,Checkout with valid details,1. Log in 2. Add a book 3. Proceed to checkout 4. Enter valid address and payment 5. Place order,Payment succeeds and order is placed,High,Smoke,Passed
+TC-CHK-02,TC-33,Checkout,FR-08,Checkout with empty cart,1. Open cart with no items 2. Try to checkout,Checkout is blocked with message 'Your cart is empty',Medium,Negative,Passed
+TC-CHK-03,TC-34,Checkout,FR-08,Checkout with missing address fields,1. Proceed to checkout 2. Leave address blank 3. Place order,Validation errors; order not placed,High,Negative,Passed
+TC-CHK-04,TC-35,Checkout,FR-08,Checkout with invalid payment details,1. Enter invalid card details 2. Place order,Payment error message shown; order not placed,High,Negative,Passed
+TC-CHK-05,TC-36,Checkout,FR-08,Checkout as a visitor (not logged in),1. Log out 2. Add a book 3. Click Checkout,User is asked to log in or register first,High,Negative,Passed
+TC-CHK-06,TC-37,Checkout,FR-08,Order summary shows correct totals,1. Add 2 books 2. Open checkout,"Subtotal, shipping (if any), and total are correct",High,Regression,Failed
+TC-ORD-01,TC-38,Order Confirmation,FR-09,Confirmation page after order,1. Complete a valid checkout,"On-screen confirmation shows order number, items, total, and address",High,Smoke,Passed
+TC-ORD-02,TC-39,Order Confirmation,FR-09,Confirmation email sent,1. Complete an order 2. Check the user's inbox,Confirmation email is received with correct order details,Medium,Regression,Blocked
+TC-ORD-03,TC-40,Order Confirmation,FR-09,Cart is cleared after order,1. Complete an order 2. Open cart,Cart is empty,Medium,Regression,Passed
+TC-ACC-01,TC-41,Manage Account,FR-10,View profile details,1. Log in 2. Open My Profile,Profile shows the registered name and email,High,Regression,Passed
+TC-ACC-02,TC-42,Manage Account,FR-10,Update profile with valid details,1. Open My Profile 2. Change the name 3. Save,Success message shown; updated name is displayed after refresh,Medium,Regression,Passed
+TC-ACC-03,TC-43,Manage Account,FR-10,Update profile with invalid email,1. Open My Profile 2. Enter 'abc@@mail' as email 3. Save,Validation error shown; profile is not changed,Medium,Negative,Passed
+TC-ACC-04,TC-44,Manage Account,FR-10,View order history,1. Place an order 2. Open Order History,"The placed order is listed with order number, date, and total",Medium,Regression,Passed
+TC-ADM-01,TC-45,Admin Catalog Management,"US-10 / FR-03, FR-05",Admin adds a new book,"1. Log in as Admin 2. Open catalog management 3. Add a book with valid title, author, category, price, description, stock 4. Save",Book is saved and appears in the customer catalog and its details page,High,Regression,Passed
+TC-ADM-02,TC-46,Admin Catalog Management,"US-10 / FR-03, FR-05",Admin updates an existing book,1. Log in as Admin 2. Edit a book's price and stock 3. Save 4. View the book as a customer,Updated price and stock are shown to customers,High,Regression,Passed
+TC-ADM-03,TC-47,Admin Catalog Management,"US-10 / FR-03, FR-05",Admin adds a book with missing mandatory fields,1. Log in as Admin 2. Add a book leaving title or price blank 3. Save,Validation errors shown; book is not saved,Medium,Negative,Passed
+TC-ADM-04,TC-48,Admin Catalog Management,NFR-02,Customer cannot access admin pages,1. Log in as a Customer 2. Paste the admin catalog management URL,Access is denied or user is redirected; no admin controls shown,High,Negative,Passed
+TC-NFR-01,TC-49,Non-Functional,NFR-01,Page load time,1. Open home and catalog pages 2. Note load time,Pages load within 3 seconds under normal load,Medium,Regression,Passed
+TC-NFR-02,TC-50,Non-Functional,FR-08,Access checkout URL without login,1. Log out 2. Paste the checkout URL directly,User is redirected to login,High,Negative,Passed
+TC-NFR-03,TC-51,Non-Functional,NFR-04,Responsive layout on mobile,1. Open the site in a mobile viewport,Layout adjusts with no overlapping or broken elements,Low,Regression,Passed
+TC-NFR-04,TC-52,Non-Functional,FR-02,Session timeout after inactivity,1. Log in 2. Stay idle past the timeout 3. Click any action,User is asked to log in again,Medium,Negative,Passed
+TC-NFR-05,TC-53,Non-Functional,NFR-01,Search response time,1. Search for 3 different titles 2. Note time to results,Search results are returned within 2 seconds,Medium,Regression,Passed
+TC-NFR-06,TC-54,Non-Functional,NFR-02,Site uses HTTPS,1. Open the site over http:// 2. Open login and checkout pages 3. Check the address bar,Site redirects to HTTPS; padlock shown on login and checkout; no mixed-content warnings,High,Regression,Passed
+TC-NFR-07,TC-55,Non-Functional,NFR-04,Keyboard navigation and readable text,"1. Using only Tab/Enter, log in, search, and add a book to cart 2. Check text size and contrast",All actions work by keyboard with a visible focus; text is readable,Medium,Regression,Failed
+TC-NFR-08,TC-56,Non-Functional,NFR-02,Passwords stored in hashed form,"1. With developer or database access, check a registered user's stored password","Password is stored hashed/encrypted, not as plain text",Medium,Regression,Blocked
+TC-NFR-09,TC-57,Non-Functional,NFR-03,Availability spot check,"1. Open the site at the start, middle, and end of the test window",Site is reachable each time with no outages,Low,Regression,Blocked
