@@ -1,0 +1,1385 @@
+{
+  "testRun": {
+    "id": 2046,
+    "name": "test run1",
+    "status": "completed",
+    "executionDate": "2026-12-18T11:55:54.931Z"
+  },
+  "executions": [
+    {
+      "id": "exec-0",
+      "testCaseId": 70106,
+      "testCaseNumber": 3,
+      "testCaseName": "TC-REG-03 Register with empty mandatory fields",
+      "sectionPaths": [
+        "Negative"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7125
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-1",
+      "testCaseId": 70107,
+      "testCaseNumber": 4,
+      "testCaseName": "TC-REG-04 Register with invalid email format",
+      "sectionPaths": [
+        "Negative"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7125
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-2",
+      "testCaseId": 70111,
+      "testCaseNumber": 8,
+      "testCaseName": "TC-LOG-02 Login with wrong password",
+      "sectionPaths": [
+        "Negative"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7127
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-3",
+      "testCaseId": 70116,
+      "testCaseNumber": 13,
+      "testCaseName": "TC-LOG-07 Login repeatedly as a regular flow",
+      "sectionPaths": [
+        "Automation Candidate"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7129
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-4",
+      "testCaseId": 70121,
+      "testCaseNumber": 18,
+      "testCaseName": "TC-SRC-02 Search by author name",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7131
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-04",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-5",
+      "testCaseId": 70126,
+      "testCaseNumber": 23,
+      "testCaseName": "TC-DET-01 View book details",
+      "sectionPaths": [
+        "Smoke"
+      ],
+      "priority": "critical",
+      "sectionScopeIds": [
+        7134
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-05",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-6",
+      "testCaseId": 70131,
+      "testCaseNumber": 28,
+      "testCaseName": "TC-CART-04 Remove a book from cart",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7137
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-07",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-7",
+      "testCaseId": 70136,
+      "testCaseNumber": 33,
+      "testCaseName": "TC-CHK-02 Checkout with empty cart",
+      "sectionPaths": [
+        "Negative"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7141
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-08",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-8",
+      "testCaseId": 70142,
+      "testCaseNumber": 39,
+      "testCaseName": "TC-ORD-02 Confirmation email sent",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7144
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-09",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "blocked",
+      "duration": 0,
+      "notes": "Blocked: no email service is configured in the test environment, so the confirmation email can't be checked. Retest once email is enabled.",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-9",
+      "testCaseId": 70147,
+      "testCaseNumber": 44,
+      "testCaseName": "TC-ACC-04 View order history",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7145
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-10",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-10",
+      "testCaseId": 70152,
+      "testCaseNumber": 49,
+      "testCaseName": "TC-NFR-01 Page load time",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7149
+      ],
+      "automationFlags": [],
+      "jiraReference": "NFR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-11",
+      "testCaseId": 70157,
+      "testCaseNumber": 54,
+      "testCaseName": "TC-NFR-06 Site uses HTTPS",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7149
+      ],
+      "automationFlags": [],
+      "jiraReference": "NFR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-12",
+      "testCaseId": 70112,
+      "testCaseNumber": 9,
+      "testCaseName": "TC-LOG-03 Login with unregistered email",
+      "sectionPaths": [
+        "Negative"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7127
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-13",
+      "testCaseId": 70122,
+      "testCaseNumber": 19,
+      "testCaseName": "TC-SRC-03 Search with no matching result",
+      "sectionPaths": [
+        "Negative"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7132
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-04",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-14",
+      "testCaseId": 70127,
+      "testCaseNumber": 24,
+      "testCaseName": "TC-DET-02 Out-of-stock book display",
+      "sectionPaths": [
+        "Negative"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7135
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-05",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-15",
+      "testCaseId": 70137,
+      "testCaseNumber": 34,
+      "testCaseName": "TC-CHK-03 Checkout with missing address fields",
+      "sectionPaths": [
+        "Negative"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7141
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-08",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-16",
+      "testCaseId": 70138,
+      "testCaseNumber": 35,
+      "testCaseName": "TC-CHK-04 Checkout with invalid payment details",
+      "sectionPaths": [
+        "Negative"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7141
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-08",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-17",
+      "testCaseId": 70143,
+      "testCaseNumber": 40,
+      "testCaseName": "TC-ORD-03 Cart is cleared after order",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7144
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-09",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-18",
+      "testCaseId": 70148,
+      "testCaseNumber": 45,
+      "testCaseName": "TC-ADM-01 Admin adds a new book",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7147
+      ],
+      "automationFlags": [],
+      "jiraReference": "US-10",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-19",
+      "testCaseId": 70153,
+      "testCaseNumber": 50,
+      "testCaseName": "TC-NFR-02 Access checkout URL without login",
+      "sectionPaths": [
+        "Negative"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7150
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-08",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-20",
+      "testCaseId": 70108,
+      "testCaseNumber": 5,
+      "testCaseName": "TC-REG-05 Register with weak password",
+      "sectionPaths": [
+        "Negative"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7125
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "failed",
+      "duration": 0,
+      "notes": "Actual: password \"123\" was accepted and the account was created. Expected: an error showing the password rules, with registration blocked. Severity: Medium.",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-21",
+      "testCaseId": 70113,
+      "testCaseNumber": 10,
+      "testCaseName": "TC-LOG-04 Login with empty fields",
+      "sectionPaths": [
+        "Negative"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7127
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-22",
+      "testCaseId": 70117,
+      "testCaseNumber": 14,
+      "testCaseName": "TC-CAT-01 Browse the book catalog",
+      "sectionPaths": [
+        "Smoke"
+      ],
+      "priority": "critical",
+      "sectionScopeIds": [
+        7130
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-03",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-23",
+      "testCaseId": 70118,
+      "testCaseNumber": 15,
+      "testCaseName": "TC-CAT-02 Filter or sort books (category/price), if available",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7131
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-03",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-24",
+      "testCaseId": 70123,
+      "testCaseNumber": 20,
+      "testCaseName": "TC-SRC-04 Search with empty input",
+      "sectionPaths": [
+        "Negative"
+      ],
+      "priority": "low",
+      "sectionScopeIds": [
+        7132
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-04",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "failed",
+      "duration": 0,
+      "notes": "Actual: clicking Search with an empty box shows a blank results page. Expected: the full catalog, or a prompt to enter a keyword. Severity: Low.",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-25",
+      "testCaseId": 70128,
+      "testCaseNumber": 25,
+      "testCaseName": "TC-CART-01 Add a book to cart",
+      "sectionPaths": [
+        "Smoke"
+      ],
+      "priority": "critical",
+      "sectionScopeIds": [
+        7136
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-06",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-26",
+      "testCaseId": 70139,
+      "testCaseNumber": 36,
+      "testCaseName": "TC-CHK-05 Checkout as a visitor (not logged in)",
+      "sectionPaths": [
+        "Negative"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7141
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-08",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-27",
+      "testCaseId": 70144,
+      "testCaseNumber": 41,
+      "testCaseName": "TC-ACC-01 View profile details",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7145
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-10",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-28",
+      "testCaseId": 70149,
+      "testCaseNumber": 46,
+      "testCaseName": "TC-ADM-02 Admin updates an existing book",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7147
+      ],
+      "automationFlags": [],
+      "jiraReference": "US-10",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-29",
+      "testCaseId": 70154,
+      "testCaseNumber": 51,
+      "testCaseName": "TC-NFR-03 Responsive layout on mobile",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "low",
+      "sectionScopeIds": [
+        7149
+      ],
+      "automationFlags": [],
+      "jiraReference": "NFR-04",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-30",
+      "testCaseId": 70159,
+      "testCaseNumber": 56,
+      "testCaseName": "TC-NFR-08 Passwords stored in hashed form",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7149
+      ],
+      "automationFlags": [],
+      "jiraReference": "NFR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "blocked",
+      "duration": 0,
+      "notes": "Blocked: no database or developer access is available to check how passwords are stored. Needs support from the development team.",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-31",
+      "testCaseId": 70132,
+      "testCaseNumber": 29,
+      "testCaseName": "TC-CART-05 Set quantity to 0 or negative",
+      "sectionPaths": [
+        "Negative"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7138
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-07",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "failed",
+      "duration": 0,
+      "notes": "Actual: quantity 0 was accepted and the cart total showed an incorrect amount. Expected: an error, or the item removed, with no incorrect totals. Severity: Medium.",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-32",
+      "testCaseId": 70133,
+      "testCaseNumber": 30,
+      "testCaseName": "TC-CART-06 Cart persists after page refresh",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7137
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-06",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-33",
+      "testCaseId": 70104,
+      "testCaseNumber": 1,
+      "testCaseName": "TC-REG-01 Register with valid details",
+      "sectionPaths": [
+        "Smoke"
+      ],
+      "priority": "critical",
+      "sectionScopeIds": [
+        7124
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-34",
+      "testCaseId": 70109,
+      "testCaseNumber": 6,
+      "testCaseName": "TC-REG-06 Password and confirm password mismatch",
+      "sectionPaths": [
+        "Negative"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7125
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-35",
+      "testCaseId": 70114,
+      "testCaseNumber": 11,
+      "testCaseName": "TC-LOG-05 Logout",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7128
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-36",
+      "testCaseId": 70119,
+      "testCaseNumber": 16,
+      "testCaseName": "TC-CAT-03 Pagination works",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "low",
+      "sectionScopeIds": [
+        7131
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-03",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-37",
+      "testCaseId": 70124,
+      "testCaseNumber": 21,
+      "testCaseName": "TC-SRC-05 Search by title (repeatable)",
+      "sectionPaths": [
+        "Automation Candidate"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7133
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-04",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-38",
+      "testCaseId": 70129,
+      "testCaseNumber": 26,
+      "testCaseName": "TC-CART-02 Add multiple different books",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7137
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-06",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-39",
+      "testCaseId": 70134,
+      "testCaseNumber": 31,
+      "testCaseName": "TC-CART-07 Add to cart (repeatable flow)",
+      "sectionPaths": [
+        "Automation Candidate"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7139
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-06",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-40",
+      "testCaseId": 70140,
+      "testCaseNumber": 37,
+      "testCaseName": "TC-CHK-06 Order summary shows correct totals",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7142
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-08",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "failed",
+      "duration": 0,
+      "notes": "Actual: the order total did not include the shipping charge. Expected: subtotal, shipping, and total all correct. Severity: High, because customers would be charged the wrong amount.",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-41",
+      "testCaseId": 70145,
+      "testCaseNumber": 42,
+      "testCaseName": "TC-ACC-02 Update profile with valid details",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7145
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-10",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-42",
+      "testCaseId": 70150,
+      "testCaseNumber": 47,
+      "testCaseName": "TC-ADM-03 Admin adds a book with missing mandatory fields",
+      "sectionPaths": [
+        "Negative"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7148
+      ],
+      "automationFlags": [],
+      "jiraReference": "US-10",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-43",
+      "testCaseId": 70155,
+      "testCaseNumber": 52,
+      "testCaseName": "TC-NFR-04 Session timeout after inactivity",
+      "sectionPaths": [
+        "Negative"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7150
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-44",
+      "testCaseId": 70158,
+      "testCaseNumber": 55,
+      "testCaseName": "TC-NFR-07 Keyboard navigation and readable text",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7149
+      ],
+      "automationFlags": [],
+      "jiraReference": "NFR-04",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "failed",
+      "duration": 0,
+      "notes": "Actual: no visible focus outline when tabbing through the search box. Expected: a clear focus indicator on every field and button. Severity: Medium.",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-45",
+      "testCaseId": 70160,
+      "testCaseNumber": 57,
+      "testCaseName": "TC-NFR-09 Availability spot check",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "low",
+      "sectionScopeIds": [
+        7149
+      ],
+      "automationFlags": [],
+      "jiraReference": "NFR-03",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "blocked",
+      "duration": 0,
+      "notes": "Blocked: only one test window was available, so the start, middle, and end availability checks could not be done. Retest across a longer window.",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-46",
+      "testCaseId": 70105,
+      "testCaseNumber": 2,
+      "testCaseName": "TC-REG-02 Register with an already registered email",
+      "sectionPaths": [
+        "Negative"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7125
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-47",
+      "testCaseId": 70110,
+      "testCaseNumber": 7,
+      "testCaseName": "TC-LOG-01 Login with valid credentials",
+      "sectionPaths": [
+        "Smoke"
+      ],
+      "priority": "critical",
+      "sectionScopeIds": [
+        7126
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-48",
+      "testCaseId": 70115,
+      "testCaseNumber": 12,
+      "testCaseName": "TC-LOG-06 Password field is masked",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "low",
+      "sectionScopeIds": [
+        7128
+      ],
+      "automationFlags": [],
+      "jiraReference": "NFR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-49",
+      "testCaseId": 70120,
+      "testCaseNumber": 17,
+      "testCaseName": "TC-SRC-01 Search by valid title",
+      "sectionPaths": [
+        "Smoke"
+      ],
+      "priority": "critical",
+      "sectionScopeIds": [
+        7130
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-04",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-50",
+      "testCaseId": 70125,
+      "testCaseNumber": 22,
+      "testCaseName": "TC-SRC-06 Search by category",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7131
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-04",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-51",
+      "testCaseId": 70130,
+      "testCaseNumber": 27,
+      "testCaseName": "TC-CART-03 Update quantity",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7137
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-07",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-52",
+      "testCaseId": 70135,
+      "testCaseNumber": 32,
+      "testCaseName": "TC-CHK-01 Checkout with valid details",
+      "sectionPaths": [
+        "Smoke"
+      ],
+      "priority": "critical",
+      "sectionScopeIds": [
+        7140
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-08",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-53",
+      "testCaseId": 70141,
+      "testCaseNumber": 38,
+      "testCaseName": "TC-ORD-01 Confirmation page after order",
+      "sectionPaths": [
+        "Smoke"
+      ],
+      "priority": "critical",
+      "sectionScopeIds": [
+        7143
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-09",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-54",
+      "testCaseId": 70146,
+      "testCaseNumber": 43,
+      "testCaseName": "TC-ACC-03 Update profile with invalid email",
+      "sectionPaths": [
+        "Negative"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7146
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-10",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-55",
+      "testCaseId": 70151,
+      "testCaseNumber": 48,
+      "testCaseName": "TC-ADM-04 Customer cannot access admin pages",
+      "sectionPaths": [
+        "Negative"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7148
+      ],
+      "automationFlags": [],
+      "jiraReference": "NFR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-56",
+      "testCaseId": 70156,
+      "testCaseNumber": 53,
+      "testCaseName": "TC-NFR-05 Search response time",
+      "sectionPaths": [
+        "Regression"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7149
+      ],
+      "automationFlags": [],
+      "jiraReference": "NFR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 417,
+      "executedByName": "Danish wajid",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    }
+  ],
+  "summary": {
+    "total": 57,
+    "passed": 49,
+    "failed": 5,
+    "skipped": 0,
+    "duration": 0
+  }
+}
